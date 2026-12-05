@@ -1,54 +1,38 @@
-<div align="center">
+# Youssef Ahmed
 
-  <!-- Neon Green Cyberpunk Header -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FF66&height=200&section=header&text=Youssef%20Ahmed&fontSize=50&fontColor=000000&animation=twinkle" width="100%" />
+Full-Stack .NET Developer | C# · ASP.NET Core · Angular · SQL Server
+Information Systems Student in Egypt
 
-  <br/>
+I build web applications and database projects while growing my skills in the .NET ecosystem.
 
-  <!-- Neon Typing Animation -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00FF66&center=true&vCenter=true&width=700&lines=Full-Stack+.NET+Developer;Building+Scalable+Web+Applications;C%23+%7C+ASP.NET+Core+%7C+Angular+%7C+SQL+Server" alt="Typing SVG" />
+## Featured projects
 
-</div>
+| Project | What it includes |
+| --- | --- |
+| [ToDo List](https://github.com/eng-Youssef-sva/ToDoApi) | ASP.NET Core MVC task manager with SQL Server persistence and responsive Razor views. |
+| [Doctor Reservation](https://github.com/eng-Youssef-sva/Doctor_Reservation) | ASP.NET Core MVC starter with an EF Core appointment domain model. |
+| [Online Store](https://github.com/eng-Youssef-sva/Online-Store) | C# and EF Core store models with LINQ query examples. |
+| [Student Management](https://github.com/eng-Youssef-sva/Student_Management) | Console app for students, instructors, courses, and enrollment. |
+| [Company DB SQL Scripts](https://github.com/eng-Youssef-sva/CompanyDB-SQL-Scripts) | SQL Server schema and query practice with a sample employee dataset. |
 
----
+## More projects
 
-### 🚀 Current Projects
-* **Youssef.dev Portfolio** - Full-Stack Personal Portfolio application built with Angular & .NET Core.
-* **Database & ERD Systems** - Complex Database Schemas & Queries built using SQL Server & ERDPlus.
+**C# and .NET**
+[Student System](https://github.com/eng-Youssef-sva/StudentSystem) · [Sales Database](https://github.com/eng-Youssef-sva/SalesDatabase) · [Library Management](https://github.com/eng-Youssef-sva/Library-Management-System) · [Examination System](https://github.com/eng-Youssef-sva/Examination_Mangement_System) · [Cleaning Service Calculator](https://github.com/eng-Youssef-sva/Cleaning_Service) · [Number List App](https://github.com/eng-Youssef-sva/Task2.2)
 
----
+**SQL Server**
+[Database Operations](https://github.com/eng-Youssef-sva/SQL-Server-DDL-Database-Operations) · [Barwon Health Database](https://github.com/eng-Youssef-sva/Brawon_Heath_Datebase) · [Movie Database](https://github.com/eng-Youssef-sva/MovieDB-SQLServer) · [SQL Practice Tasks](https://github.com/eng-Youssef-sva/full_DB_Taskes)
 
-### 💻 Tech Stack
+## Tech stack
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="45" height="45"/> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="45" height="45"/> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="angular" width="45" height="45"/> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="45" height="45"/> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" alt="mssql" width="45" height="45"/> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="45" height="45"/> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="45" height="45"/> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="45" height="45"/>
-</p>
+![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
----
+## Connect
 
-### 📫 Connect with Me
+[LinkedIn](https://www.linkedin.com/in/eng-youssef-ahmed)
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/eng-youssef-ahmed" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="linkedin" width="40" height="40"/>
-  </a> &nbsp;&nbsp;
-  <a href="mailto:ya.youssefahmed0@gmail.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="gmail" width="40" height="40"/>
-  </a>
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=eng-Youssef-sva&show_icons=true&theme=tokyonight" alt="Youssef's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eng-Youssef-sva&layout=compact&theme=tokyonight" alt="Top Languages" width="48%" />
-</p>
+If you find one of my projects useful, feedback and contributions are welcome. A star on the project is appreciated.
