@@ -1,38 +1,93 @@
-# Youssef Ahmed
+<div align="center">
 
-Full-Stack .NET Developer | C# · ASP.NET Core · Angular · SQL Server
-Information Systems Student in Egypt
+  <!-- الاسم متحرك بتأثير الكتابة -->
+  <a href="https://github.com/eng-Youssef-sva">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Youssef+Ahmed+%F0%9F%91%8B;Full-Stack+.NET+Developer;Information+Systems+Student" alt="Typing SVG" />
+  </a>
 
-I build web applications and database projects while growing my skills in the .NET ecosystem.
+  <p align="center">
+    <strong>C# · ASP.NET Core · Entity Framework Core · Angular · SQL Server</strong>
+    <br />
+    <sub>Building scalable web applications and clean database architectures in Egypt.</sub>
+  </p>
 
-## Featured projects
+  <br />
 
-| Project | What it includes |
-| --- | --- |
-| [ToDo List](https://github.com/eng-Youssef-sva/ToDoApi) | ASP.NET Core MVC task manager with SQL Server persistence and responsive Razor views. |
-| [Doctor Reservation](https://github.com/eng-Youssef-sva/Doctor_Reservation) | ASP.NET Core MVC starter with an EF Core appointment domain model. |
-| [Online Store](https://github.com/eng-Youssef-sva/Online-Store) | C# and EF Core store models with LINQ query examples. |
-| [Student Management](https://github.com/eng-Youssef-sva/Student_Management) | Console app for students, instructors, courses, and enrollment. |
-| [Company DB SQL Scripts](https://github.com/eng-Youssef-sva/CompanyDB-SQL-Scripts) | SQL Server schema and query practice with a sample employee dataset. |
+  <!-- أيقونات التواصل بحجم كبير -->
+  <p align="center">
+    <a href="https://www.linkedin.com/in/eng-youssef-ahmed" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="36" alt="LinkedIn" />
+    </a>
+    &nbsp;&nbsp;
+    <a href="https://github.com/eng-Youssef-sva" target="_blank">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="36" alt="GitHub" />
+    </a>
+  </p>
 
-## More projects
+</div>
 
-**C# and .NET**
-[Student System](https://github.com/eng-Youssef-sva/StudentSystem) · [Sales Database](https://github.com/eng-Youssef-sva/SalesDatabase) · [Library Management](https://github.com/eng-Youssef-sva/Library-Management-System) · [Examination System](https://github.com/eng-Youssef-sva/Examination_Mangement_System) · [Cleaning Service Calculator](https://github.com/eng-Youssef-sva/Cleaning_Service) · [Number List App](https://github.com/eng-Youssef-sva/Task2.2)
+<br />
 
-**SQL Server**
-[Database Operations](https://github.com/eng-Youssef-sva/SQL-Server-DDL-Database-Operations) · [Barwon Health Database](https://github.com/eng-Youssef-sva/Brawon_Heath_Datebase) · [Movie Database](https://github.com/eng-Youssef-sva/MovieDB-SQLServer) · [SQL Practice Tasks](https://github.com/eng-Youssef-sva/full_DB_Taskes)
+---
 
-## Tech stack
+### 🛠️ Tech Stack
 
-![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css,git,github,visualstudio,vscode&perline=6" height="52" alt="Tech Stack Icons" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="32" alt="SQL Server" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="32" alt="EF Core" />
+</div>
 
-## Connect
+<br />
 
-[LinkedIn](https://www.linkedin.com/in/eng-youssef-ahmed)
+---
 
-If you find one of my projects useful, feedback and contributions are welcome. A star on the project is appreciated.
+### 🚀 Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[ToDo List](https://github.com/eng-Youssef-sva/ToDoApi)** | Task manager with SQL Server persistence and responsive Razor views. | `ASP.NET Core MVC` `SQL Server` |
+| **[Doctor Reservation](https://github.com/eng-Youssef-sva/Doctor_Reservation)** | Medical appointment booking starter with a structured domain model. | `ASP.NET Core MVC` `EF Core` |
+| **[Online Store](https://github.com/eng-Youssef-sva/Online-Store)** | Store data models with practical LINQ query implementations. | `C#` `EF Core` `LINQ` |
+| **[Student Management](https://github.com/eng-Youssef-sva/Student_Management)** | Console system managing students, instructors, courses, and enrollments. | `C#` `OOP` |
+| **[Company DB SQL Scripts](https://github.com/eng-Youssef-sva/CompanyDB-SQL-Scripts)** | Database schema design and advanced query practice on employee datasets. | `T-SQL` `SQL Server` |
+
+<br />
+
+---
+
+### 📂 More Projects
+
+<details>
+  <summary><b>🔹 C# & .NET Applications</b> (Click to expand)</summary>
+  <br />
+
+  - **[Student System](https://github.com/eng-Youssef-sva/StudentSystem)** — Academic records and course tracking.
+  - **[Sales Database](https://github.com/eng-Youssef-sva/SalesDatabase)** — Code-First database modeling for retail sales.
+  - **[Library Management](https://github.com/eng-Youssef-sva/Library-Management-System)** — Book inventory and borrowing workflows.
+  - **[Examination System](https://github.com/eng-Youssef-sva/Examination_Mangement_System)** — Automated exam creation and grading logic.
+  - **[Cleaning Service Calculator](https://github.com/eng-Youssef-sva/Cleaning_Service)** — Service pricing and estimate calculator.
+  - **[Number List App](https://github.com/eng-Youssef-sva/Task2.2)** — List manipulation and algorithmic operations.
+
+</details>
+
+<details>
+  <summary><b>🗄️ SQL Server & Database Design</b> (Click to expand)</summary>
+  <br />
+
+  - **[Database Operations](https://github.com/eng-Youssef-sva/SQL-Server-DDL-Database-Operations)** — DDL scripts, constraints, and table structures.
+  - **[Barwon Health Database](https://github.com/eng-Youssef-sva/Brawon_Heath_Datebase)** — Healthcare relational schema and queries.
+  - **[Movie Database](https://github.com/eng-Youssef-sva/MovieDB-SQLServer)** — Media catalog schema and relational joins.
+  - **[SQL Practice Tasks](https://github.com/eng-Youssef-sva/full_DB_Taskes)** — Comprehensive SQL problem-solving exercises.
+
+</details>
+
+<br />
+
+---
+
+<div align="center">
+  <sub>💡 Feedback and contributions are always welcome. If you find any repository helpful, feel free to leave a ⭐!</sub>
+</div>
